@@ -1,3 +1,15 @@
 <resources>
-    <string name="app_name">SAE302</string>
+    <string name="app_name">CALCULACLOUD</string>
+    <string name="app_description">
+        L\’application CalculaCloud permet de :
+            - Modéliser des besoins de ressources cloud
+            - Calculer une estimation à partir de données structurées
+            - Séparer saisie, résultat et détail
+            - Gérer les erreurs et les cas limites
+        Elle illustre :
+            - Le passage de donnée entre activitée
+            - la lecture et le parsing d\'un fichier JSON
+            - la gestion du réseau (vérification wifi / données mobiles, téléchargement HTTP)
+            - la gestion du cloud
+    </string>
 </resources>
