@@ -12,4 +12,10 @@
             - la gestion du réseau (vérification wifi / données mobiles, téléchargement HTTP)
             - la gestion du cloud
     </string>
+    <string-array name="choix_disponibilite">
+        <item>99 %</item>
+        <item>99,9 %</item>
+        <item>99,95 %</item>
+        <item>99,99 %</item>
+    </string-array>
 </resources>
