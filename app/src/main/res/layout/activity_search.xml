@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    xmlns:app="http://schemas.android.com/apk/res-auto">
+    tools:context=".SearchActivity">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -19,11 +21,11 @@
 
             <ImageButton
                 android:id="@+id/logo"
-                app:srcCompat="@drawable/ic_launcher_foreground"
                 android:layout_width="48dp"
                 android:layout_height="64dp"
                 android:layout_weight="1"
-                android:background="#00FFFFFF" />
+                android:background="#00FFFFFF"
+                app:srcCompat="@drawable/ic_launcher_foreground" />
 
             <Button
                 android:id="@+id/search"
@@ -37,10 +39,10 @@
 
             <ImageButton
                 android:id="@+id/settings"
-                app:srcCompat="@drawable/settings_icon"
                 android:layout_width="55dp"
                 android:layout_height="64dp"
-                android:background="#00FFFFFF" />
+                android:background="#00FFFFFF"
+                app:srcCompat="@drawable/settings_icon" />
 
         </LinearLayout>
 
@@ -266,5 +268,4 @@
         </LinearLayout>
 
     </LinearLayout>
-
 </androidx.constraintlayout.widget.ConstraintLayout>
