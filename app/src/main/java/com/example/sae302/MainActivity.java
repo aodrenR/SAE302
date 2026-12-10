@@ -1,6 +1,9 @@
 package com.example.sae302;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button;
+import android.widget.ImageButton;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -9,6 +12,8 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
+    Button button_search;
+    ImageButton button_settings;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -19,6 +24,19 @@ public class MainActivity extends AppCompatActivity {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
+        });
+
+        button_search = findViewById(R.id.search);
+        button_settings = findViewById(R.id.settings);
+
+        button_search.setOnClickListener(View -> {
+                Intent i = new Intent(MainActivity.this, SearchActivity.class);
+                startActivity(i);
+        });
+
+        button_settings.setOnClickListener(View -> {
+            Intent i = new Intent(MainActivity.this, SettingsActivity.class);
+            startActivity(i);
         });
     }
 }
